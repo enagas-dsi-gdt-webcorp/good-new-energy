@@ -1,15 +1,23 @@
 .social-links {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
 }
 
 .social-links .social-links-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 44px;
-  min-height: 44px;
+  min-width: 35px;
+  min-height: 35px;
   color: inherit;
+  background-color: var(--proactivos-color);
+  border-radius: 50%;
+  transition: filter 0.3s ease;
+}
+.social-links .social-links-link:hover{
+  filter: drop-shadow(1px 1px 4px var(--proactivos-color));
 }
 
 .social-links .social-links-icon {
@@ -22,6 +30,7 @@
   font-size: 16px;
   font-weight: normal;
   line-height: 1;
+  color: var(--background-color);
 }
 
 .social-links .social-links-label {
