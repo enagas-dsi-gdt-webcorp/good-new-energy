@@ -23,6 +23,10 @@ export default function decorate(block) {
   });
   ul.querySelectorAll('picture > img').forEach((img) => {
     const optimizedPic = createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }]);
+    const optimizedImg = optimizedPic.querySelector('img');
+    if (img.hasAttribute('width')) optimizedImg.width = Number(img.getAttribute('width'));
+    if (img.hasAttribute('height')) optimizedImg.height = Number(img.getAttribute('height'));
+    if (!img.alt.trim()) img.alt = '';
     moveInstrumentation(img, optimizedPic.querySelector('img'));
     img.closest('picture').replaceWith(optimizedPic);
   });

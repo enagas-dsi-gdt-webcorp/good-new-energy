@@ -18,7 +18,10 @@ function decorateSlide(row, index, total) {
   if (image) {
     image.classList.add('slider-image');
     const img = image.querySelector('img');
-    if (img && index > 0) img.loading = 'lazy';
+    if (img) {
+      img.loading = index === 0 ? 'eager' : 'lazy';
+      if (index === 0) img.fetchPriority = 'high';
+    }
   }
   const content = document.createElement('div');
   content.className = 'slider-content';
