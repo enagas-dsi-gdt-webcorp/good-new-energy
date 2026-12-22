@@ -90,6 +90,20 @@ body.appear {
     display: block;
 }
 
+main.error {
+    min-height: calc(100vh - var(--nav-height));
+    display: flex;
+    align-items: center;
+}
+
+main.error .error-number {
+    width: 100%;
+}
+
+main.error .error-number text {
+    font-family: monospace;
+}
+
 body.keyword-innovadores,
 main .section.articulos-innovadores {
     --category-color: var(--innovadores-color);

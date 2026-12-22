@@ -37,6 +37,55 @@
         {
           "component": "text",
           "valueType": "string",
+          "name": "publisher",
+          "label": "Publisher"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "canonical",
+          "label": "Canonical URL"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "robots",
+          "label": "Robots",
+          "value": "index, follow"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "alternateEs",
+          "label": "Hreflang Spanish URL"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "alternateEn",
+          "label": "Hreflang English URL"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "prev",
+          "label": "Previous pagination URL"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "next",
+          "label": "Next pagination URL"
+        },
+        {
+          "component": "richtext",
+          "valueType": "string",
+          "name": "jsonLd",
+          "label": "Additional JSON-LD"
+        },
+        {
+          "component": "text",
+          "valueType": "string",
           "name": "publicationDate",
           "label": "Publication Date"
         },

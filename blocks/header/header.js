@@ -133,6 +133,15 @@ export default async function decorate(block) {
   const navBrand = nav.querySelector('.nav-brand');
   const brandLink = navBrand?.querySelector('p a[href]');
   const brandImage = navBrand?.querySelector('picture, img');
+  if (brandImage) {
+    const logoImages = brandImage.matches('img')
+      ? [brandImage]
+      : [...brandImage.querySelectorAll('img')];
+    logoImages.forEach((img) => {
+      img.loading = 'eager';
+      img.fetchPriority = 'high';
+    });
+  }
   if (brandLink) {
     brandLink.className = '';
     brandLink.closest('.button-container, .button-wrapper')?.classList.remove('button-container', 'button-wrapper');
